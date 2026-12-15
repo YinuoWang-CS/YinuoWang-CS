@@ -60,8 +60,8 @@ STATUS : ▶ Looking for Data / Backend roles (2027)
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-0f380f?style=for-the-badge&logo=gmail&logoColor=9bbc0f)](mailto:YOUR_EMAIL@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f380f?style=for-the-badge&logo=linkedin&logoColor=9bbc0f)](https://www.linkedin.com/in/YOUR_LINKEDIN/)
+[![Email](https://img.shields.io/badge/Email-0f380f?style=for-the-badge&logo=gmail&logoColor=9bbc0f)](mailto:gs72484@student.upm.edu.my)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f380f?style=for-the-badge&logo=linkedin&logoColor=9bbc0f)](https://www.linkedin.com/in/wangyenak/)
 
 `GAME SAVED. ▶ CONTINUE?`
 
