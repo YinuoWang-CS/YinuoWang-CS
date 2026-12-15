@@ -63,6 +63,6 @@ STATUS : ▶ Looking for Data / Backend roles (2027)
 [![Email](https://img.shields.io/badge/Email-0f380f?style=for-the-badge&logo=gmail&logoColor=9bbc0f)](mailto:gs72484@student.upm.edu.my)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0f380f?style=for-the-badge&logo=linkedin&logoColor=9bbc0f)](https://www.linkedin.com/in/wangyenak/)
 
-`GAME SAVED. ▶ CONTINUE?`
+<img src="./assets/gamesaved.svg" width="100%" alt="GAME SAVED. CONTINUE?"/>
 
 </div>
