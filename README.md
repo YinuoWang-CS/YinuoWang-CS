@@ -2,7 +2,7 @@
 
 <img src="./assets/banner.svg" width="100%" alt="Wang Yinuo - Game Boy Pixel Banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2800&pause=800&color=306230&center=true&vCenter=true&width=760&lines=Loading+player+data...;Teacher+%E2%86%92+CS+MSc+(CGPA+3.81)%3A+class+change+complete!;RAG+%26+MCP+Agents+%C2%B7+SQL+%26+Tableau+%C2%B7+Java+Backend;Rigorous+Evaluation+%C2%B7+Clean+Architecture+%C2%B7+Real+Decisions." alt="typing"/>
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&duration=2800&pause=800&color=3b5dc9&center=true&vCenter=true&width=760&lines=Loading+player+data...;Teacher+%E2%86%92+CS+MSc+(CGPA+3.81)%3A+class+change+complete!;RAG+%26+MCP+Agents+%C2%B7+SQL+%26+Tableau+%C2%B7+Java+Backend;Rigorous+Evaluation+%C2%B7+Clean+Architecture+%C2%B7+Real+Decisions." alt="typing"/>
 
 </div>
 
@@ -22,29 +22,29 @@ STATUS : ▶ Open to 2027 Full-Time & Intern Roles (China / Malaysia / Global)
 
 **⚔️ Weapons (Core Languages)**
 
-![Python](https://img.shields.io/badge/Python-0f380f?style=for-the-badge&logo=python&logoColor=9bbc0f)
-![SQL](https://img.shields.io/badge/SQL-0f380f?style=for-the-badge&logo=postgresql&logoColor=9bbc0f)
-![Java_21](https://img.shields.io/badge/Java_21-0f380f?style=for-the-badge&logo=openjdk&logoColor=9bbc0f)
+![Python](https://img.shields.io/badge/Python-3b5dc9?style=for-the-badge&logo=python&logoColor=ffffff)
+![SQL](https://img.shields.io/badge/SQL-b13e53?style=for-the-badge&logo=postgresql&logoColor=ffffff)
+![Java_21](https://img.shields.io/badge/Java_21-ef7d57?style=for-the-badge&logo=openjdk&logoColor=ffffff)
 
 **🛡️ Gear (AI, Data & Engineering Stack)**
 
-![LangChain](https://img.shields.io/badge/LangChain-306230?style=for-the-badge&logo=chainlink&logoColor=9bbc0f)
-![Chroma_RAG](https://img.shields.io/badge/Chroma_&_RAG-306230?style=for-the-badge&logo=databricks&logoColor=9bbc0f)
-![FastMCP](https://img.shields.io/badge/MCP_Server-306230?style=for-the-badge&logo=anthropic&logoColor=9bbc0f)
-![PyTorch](https://img.shields.io/badge/PyTorch-306230?style=for-the-badge&logo=pytorch&logoColor=9bbc0f)
-![Hugging_Face](https://img.shields.io/badge/Hugging_Face-306230?style=for-the-badge&logo=huggingface&logoColor=9bbc0f)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-306230?style=for-the-badge&logo=scikitlearn&logoColor=9bbc0f)
-![pandas](https://img.shields.io/badge/pandas_&_SciPy-306230?style=for-the-badge&logo=pandas&logoColor=9bbc0f)
-![Tableau](https://img.shields.io/badge/Tableau-306230?style=for-the-badge&logo=tableau&logoColor=9bbc0f)
-![Excel](https://img.shields.io/badge/Excel-306230?style=for-the-badge&logo=googlesheets&logoColor=9bbc0f)
-![Spring_Boot](https://img.shields.io/badge/Spring_Boot_3.5-306230?style=for-the-badge&logo=springboot&logoColor=9bbc0f)
-![MySQL](https://img.shields.io/badge/MySQL_8-306230?style=for-the-badge&logo=mysql&logoColor=9bbc0f)
-![Docker](https://img.shields.io/badge/Docker-306230?style=for-the-badge&logo=docker&logoColor=9bbc0f)
-![Git](https://img.shields.io/badge/Git-306230?style=for-the-badge&logo=git&logoColor=9bbc0f)
+![LangChain](https://img.shields.io/badge/LangChain-257179?style=for-the-badge&logo=chainlink&logoColor=ffffff)
+![Chroma_RAG](https://img.shields.io/badge/Chroma_&_RAG-5d275d?style=for-the-badge&logo=databricks&logoColor=ffffff)
+![FastMCP](https://img.shields.io/badge/MCP_Server-b13e53?style=for-the-badge&logo=anthropic&logoColor=ffffff)
+![PyTorch](https://img.shields.io/badge/PyTorch-ef7d57?style=for-the-badge&logo=pytorch&logoColor=ffffff)
+![Hugging_Face](https://img.shields.io/badge/Hugging_Face-3b5dc9?style=for-the-badge&logo=huggingface&logoColor=ffffff)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-38b764?style=for-the-badge&logo=scikitlearn&logoColor=ffffff)
+![pandas](https://img.shields.io/badge/pandas_&_SciPy-c8871a?style=for-the-badge&logo=pandas&logoColor=ffffff)
+![Tableau](https://img.shields.io/badge/Tableau-7c3fa6?style=for-the-badge&logo=tableau&logoColor=ffffff)
+![Excel](https://img.shields.io/badge/Excel-1f8a8a?style=for-the-badge&logo=googlesheets&logoColor=ffffff)
+![Spring_Boot](https://img.shields.io/badge/Spring_Boot_3.5-3b5dc9?style=for-the-badge&logo=springboot&logoColor=ffffff)
+![MySQL](https://img.shields.io/badge/MySQL_8-257179?style=for-the-badge&logo=mysql&logoColor=ffffff)
+![Docker](https://img.shields.io/badge/Docker-5d275d?style=for-the-badge&logo=docker&logoColor=ffffff)
+![Git](https://img.shields.io/badge/Git-b13e53?style=for-the-badge&logo=git&logoColor=ffffff)
 
 <img src="./assets/quests.svg" width="100%" alt="QUEST LOG"/>
 
-> 🎮 **SELECT A CARTRIDGE** — Click any pixel block below to jump straight into the repository, or expand the **Architecture & Method Codex** underneath for full design trade-offs.
+> 👾 **SELECT A CARTRIDGE** — Click any pixel block below to jump straight into the repository, or expand the **Architecture & Method Codex** underneath for full design trade-offs. 🔊 Want the 8-bit click sounds? Open the [portfolio site](https://yinuowang-cs.github.io/).
 
 <p align="center">
   <a href="https://github.com/YinuoWang-CS/ran-spec-rag">
@@ -152,8 +152,8 @@ STATUS : ▶ Open to 2027 Full-Time & Intern Roles (China / Malaysia / Global)
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YinuoWang-CS&show_icons=true&hide_border=false&bg_color=0f380f&title_color=9bbc0f&text_color=8bac0f&icon_color=9bbc0f&border_color=306230&border_radius=0" alt="stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YinuoWang-CS&layout=compact&bg_color=0f380f&title_color=9bbc0f&text_color=8bac0f&border_color=306230&border_radius=0" alt="top langs"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YinuoWang-CS&show_icons=true&hide_border=false&bg_color=1a1c2c&title_color=ffcd75&text_color=f4f4f4&icon_color=ef7d57&border_color=3b5dc9&border_radius=0" alt="stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YinuoWang-CS&layout=compact&bg_color=1a1c2c&title_color=73eff7&text_color=f4f4f4&border_color=3b5dc9&border_radius=0" alt="top langs"/>
 
 <img src="https://raw.githubusercontent.com/YinuoWang-CS/YinuoWang-CS/output/snake-gameboy.svg" width="100%" alt="snake eating contributions"/>
 
@@ -163,10 +163,10 @@ STATUS : ▶ Open to 2027 Full-Time & Intern Roles (China / Malaysia / Global)
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Portfolio_Website-0f380f?style=for-the-badge&logo=googlechrome&logoColor=9bbc0f)](https://yinuowang-cs.github.io/)
-[![Tableau](https://img.shields.io/badge/Tableau_Public-0f380f?style=for-the-badge&logo=tableau&logoColor=9bbc0f)](https://public.tableau.com/app/profile/wang.yinuo7564/vizzes)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f380f?style=for-the-badge&logo=linkedin&logoColor=9bbc0f)](https://www.linkedin.com/in/wangyenak/)
-[![Email](https://img.shields.io/badge/Email-0f380f?style=for-the-badge&logo=gmail&logoColor=9bbc0f)](mailto:wangyenak@gmail.com)
+[![Website](https://img.shields.io/badge/Portfolio_Website-3b5dc9?style=for-the-badge&logo=googlechrome&logoColor=ffffff)](https://yinuowang-cs.github.io/)
+[![Tableau](https://img.shields.io/badge/Tableau_Public-ef7d57?style=for-the-badge&logo=tableau&logoColor=ffffff)](https://public.tableau.com/app/profile/wang.yinuo7564/vizzes)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-257179?style=for-the-badge&logo=linkedin&logoColor=ffffff)](https://www.linkedin.com/in/wangyenak/)
+[![Email](https://img.shields.io/badge/Email-b13e53?style=for-the-badge&logo=gmail&logoColor=ffffff)](mailto:wangyenak@gmail.com)
 
 <img src="./assets/gamesaved.svg" width="100%" alt="GAME SAVED. CONTINUE?"/>
 
