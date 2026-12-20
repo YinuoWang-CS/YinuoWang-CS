@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="142" viewBox="0 0 840 142" shape-rendering="crispEdges">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+    .blink { animation: b 1.1s steps(1) infinite; }
+    @keyframes b { 50% { opacity: 0.2; } }
+  </style>
+  <rect x="4" y="4" width="836" height="138" fill="#071f07"/>
+  <rect x="0" y="0" width="836" height="138" fill="#306230"/>
+  <rect x="4" y="4" width="828" height="130" fill="#0f380f"/>
+  <rect x="10" y="10" width="816" height="24" fill="#306230"/>
+  <text x="22" y="26" fill="#9bbc0f" font-size="12" font-weight="700" class="mono">⚔️ BOSS FIGHT · UPM MSc THESIS RESEARCH (7 CONFIGS x 3 SEEDS · 32,475 POSTS)</text>
+  <rect x="700" y="13" width="120" height="18" fill="#9bbc0f"/>
+  <text x="760" y="26" fill="#0f380f" font-size="11" font-weight="700" text-anchor="middle" class="mono">9.1x FASTER ★</text>
+
+  <rect x="12" y="40" width="812" height="86" fill="#9bbc0f"/>
+  <g fill="#8bac0f" opacity="0.3">
+    <rect x="12" y="50" width="812" height="1"/><rect x="12" y="60" width="812" height="1"/>
+    <rect x="12" y="70" width="812" height="1"/><rect x="12" y="80" width="812" height="1"/>
+    <rect x="12" y="90" width="812" height="1"/><rect x="12" y="100" width="812" height="1"/>
+    <rect x="12" y="110" width="812" height="1"/><rect x="12" y="120" width="812" height="1"/>
+  </g>
+  <text x="22" y="58" fill="#0f380f" font-size="13.5" font-weight="700" class="mono">Lightweight BERT + Sparsemax for Noisy Chinese Short-Text Sentiment Analysis</text>
+  <text x="22" y="78" fill="#0f380f" font-size="11" font-weight="700" class="mono">OUTCOME: Fixed 11.7% SMP2020 train-test leakage | Non-inferior Macro-F1 (-0.24/-0.47 95% LB) | 9.1x batch &amp; 17.9x/post speedup</text>
+  <text x="22" y="97" fill="#0f380f" font-size="10.8" font-weight="600" class="mono">ARCH   : BERT Encoder -&gt; Exact-Zero Sparsemax Pooling (drops CTM + Bi-GRU bloat; all fine-tuned variants within 0.29 F1 pts)</text>
+  <text x="22" y="116" fill="#1b4d1b" font-size="10.6" font-weight="600" class="mono">WHY    : Softmax spreads noise weight; erasure + 3-rater blind study (Krippendorff alpha) proved 55-72% top weights hit punctuation</text>
+</svg>

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="186" viewBox="0 0 412 186" shape-rendering="crispEdges">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+    .blink { animation: b 1.1s steps(1) infinite; }
+    @keyframes b { 50% { opacity: 0.15; } }
+  </style>
+  <!-- Cartridge outer pixel border & 3D shadow -->
+  <rect x="4" y="4" width="408" height="182" fill="#071f07"/>
+  <rect x="0" y="0" width="408" height="182" fill="#306230"/>
+  <!-- Top Game Boy cartridge notch & grip grooves -->
+  <rect x="380" y="0" width="28" height="10" fill="#071f07"/>
+  <rect x="4" y="4" width="372" height="174" fill="#0f380f"/>
+  <rect x="376" y="10" width="28" height="168" fill="#0f380f"/>
+  <!-- Cartridge top header bar -->
+  <rect x="8" y="8" width="392" height="22" fill="#306230"/>
+  <rect x="12" y="12" width="6" height="6" fill="#9bbc0f"/>
+  <text x="24" y="23" fill="#9bbc0f" font-size="11" font-weight="700" class="mono">QUEST 04 · EXPERIMENTATION</text>
+  <rect x="322" y="11" width="74" height="16" fill="#9bbc0f"/>
+  <text x="359" y="23" fill="#0f380f" font-size="10.5" font-weight="700" text-anchor="middle" class="mono">CLEAR ★</text>
+
+  <!-- Icon Box + Title -->
+  <rect x="14" y="36" width="36" height="36" fill="#184a18" stroke="#306230" stroke-width="2"/>
+  <rect x="20" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="23" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="26" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="29" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="32" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="35" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="38" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="41" y="42" width="3" height="3" fill="#9bbc0f"/><rect x="20" y="45" width="3" height="3" fill="#9bbc0f"/><rect x="29" y="45" width="3" height="3" fill="#9bbc0f"/><rect x="32" y="45" width="3" height="3" fill="#9bbc0f"/><rect x="41" y="45" width="3" height="3" fill="#9bbc0f"/><rect x="20" y="48" width="3" height="3" fill="#9bbc0f"/><rect x="23" y="48" width="3" height="3" fill="#9bbc0f"/><rect x="38" y="48" width="3" height="3" fill="#9bbc0f"/><rect x="41" y="48" width="3" height="3" fill="#9bbc0f"/><rect x="26" y="51" width="3" height="3" fill="#9bbc0f"/><rect x="29" y="51" width="3" height="3" fill="#9bbc0f"/><rect x="32" y="51" width="3" height="3" fill="#9bbc0f"/><rect x="35" y="51" width="3" height="3" fill="#9bbc0f"/><rect x="26" y="54" width="3" height="3" fill="#9bbc0f"/><rect x="29" y="54" width="3" height="3" fill="#9bbc0f"/><rect x="32" y="54" width="3" height="3" fill="#9bbc0f"/><rect x="35" y="54" width="3" height="3" fill="#9bbc0f"/><rect x="20" y="57" width="3" height="3" fill="#9bbc0f"/><rect x="23" y="57" width="3" height="3" fill="#9bbc0f"/><rect x="38" y="57" width="3" height="3" fill="#9bbc0f"/><rect x="41" y="57" width="3" height="3" fill="#9bbc0f"/><rect x="20" y="60" width="3" height="3" fill="#9bbc0f"/><rect x="26" y="60" width="3" height="3" fill="#9bbc0f"/><rect x="29" y="60" width="3" height="3" fill="#9bbc0f"/><rect x="32" y="60" width="3" height="3" fill="#9bbc0f"/><rect x="35" y="60" width="3" height="3" fill="#9bbc0f"/><rect x="41" y="60" width="3" height="3" fill="#9bbc0f"/><rect x="20" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="23" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="26" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="29" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="32" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="35" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="38" y="63" width="3" height="3" fill="#9bbc0f"/><rect x="41" y="63" width="3" height="3" fill="#9bbc0f"/>
+  <text x="58" y="53" fill="#9bbc0f" font-size="15" font-weight="700" class="mono">A/B Test: 90,188 Players</text>
+  <!-- Pixel HP/Clear Bar -->
+  <rect x="58" y="60" width="336" height="8" fill="#184a18"/>
+  <rect x="58" y="60" width="336" height="8" fill="#8bac0f"/>
+  <rect x="58" y="60" width="336" height="2" fill="#9bbc0f"/>
+
+  <!-- Screen Inset (Game Boy LCD green) -->
+  <rect x="12" y="76" width="384" height="76" fill="#8bac0f"/>
+  <rect x="14" y="78" width="380" height="72" fill="#9bbc0f"/>
+  <!-- Subtle LCD scanlines -->
+  <g fill="#8bac0f" opacity="0.32">
+    <rect x="14" y="84" width="380" height="1"/>
+    <rect x="14" y="92" width="380" height="1"/>
+    <rect x="14" y="100" width="380" height="1"/>
+    <rect x="14" y="108" width="380" height="1"/>
+    <rect x="14" y="116" width="380" height="1"/>
+    <rect x="14" y="124" width="380" height="1"/>
+    <rect x="14" y="132" width="380" height="1"/>
+    <rect x="14" y="140" width="380" height="1"/>
+  </g>
+  <!-- 3 structured lines: RESULT, ARCH, WHY -->
+  <text x="20" y="95" fill="#0f380f" font-size="10.4" font-weight="700" class="mono">D7 Retention 19.02%-&gt;18.20% (Holm p=0.005) -&gt; NO SHIP</text>
+  <rect x="20" y="101" width="368" height="1" fill="#306230" opacity="0.45"/>
+  <text x="20" y="117" fill="#0f380f" font-size="10" font-weight="600" class="mono">ARCH: SRM Chi2 &amp; MDE Power -&gt; Z-Test + 10K Bootstrap + Holm</text>
+  <text x="20" y="137" fill="#1b4d1b" font-size="9.7" font-weight="600" class="mono">WHY: Non-parametric + FWER control prevents false shipping</text>
+
+  <!-- Bottom CTA Footer -->
+  <rect x="12" y="156" width="384" height="18" fill="#184a18"/>
+  <text x="20" y="169" fill="#9bbc0f" font-size="10.2" font-weight="700" class="mono blink">▶</text>
+  <text x="34" y="169" fill="#9bbc0f" font-size="10.2" font-weight="700" class="mono">CLICK BLOCK TO OPEN REPO [ab-test-cookie-cats]</text>
+</svg>
