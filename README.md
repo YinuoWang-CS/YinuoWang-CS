@@ -32,6 +32,7 @@ STATUS : ▶ Looking for AI / Data / Backend roles (2027)
 **🛡️ Gear (AI & Data)**
 
 ![LangChain](https://img.shields.io/badge/LangChain-306230?style=for-the-badge&logo=langchain&logoColor=9bbc0f)
+![LangGraph](https://img.shields.io/badge/LangGraph-306230?style=for-the-badge&logo=langgraph&logoColor=9bbc0f)
 ![PyTorch](https://img.shields.io/badge/PyTorch-306230?style=for-the-badge&logo=pytorch&logoColor=9bbc0f)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-306230?style=for-the-badge&logo=huggingface&logoColor=9bbc0f)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-306230?style=for-the-badge&logo=scikitlearn&logoColor=9bbc0f)
@@ -67,6 +68,10 @@ STATUS : ▶ Looking for AI / Data / Backend roles (2027)
 <td>3GPP 5G RAG + MCP server: clause chunking + BM25/Chroma RRF + cross-encoder (Hit@4 75% → 100%, 45/45 traps refused) · <a href="https://github.com/YinuoWang-CS/ran-spec-rag/tree/main/injection_test">prompt-injection test</a></td>
 </tr>
 <tr>
+<td>🤖 <a href="https://github.com/YinuoWang-CS/wallet-support-agent"><b>wallet-support-agent</b></a></td><td nowrap>Main quest</td><td><code>▓▓▓▓▓▓▓▓▓▓</code> CLEAR</td>
+<td>LangGraph support agent, a person approves every change: 51% → 86% of test scenarios by moving checks from prompts into code (82% on 38 held-out ones)</td>
+</tr>
+<tr>
 <td>📬 <a href="https://github.com/YinuoWang-CS/job-mail-tracker"><b>job-mail-tracker</b></a></td><td nowrap>Side quest</td><td><code>▓▓▓▓▓▓▓▓▓▓</code> CLEAR</td>
 <td>Chinese + English job emails → application status: sentence embeddings, company names matched 78.6% vs 20.9% for simple rules, asks a person when unsure</td>
 </tr>
@@ -95,6 +100,10 @@ STATUS : ▶ Looking for AI / Data / Backend roles (2027)
 <tr>
 <td>⚡ <a href="https://github.com/YinuoWang-CS/load-forecast-mlops"><b>load-forecast-mlops</b></a></td><td nowrap>Main quest</td><td><code>▓▓▓▓▓▓▓▓▓▓</code> CLEAR</td>
 <td>Zurich power forecast, 2.14% error vs 4.13% baseline; 32 months replayed, lockdown flagged in 2 days; MLflow + FastAPI + Kubernetes</td>
+</tr>
+<tr>
+<td>🔎 <a href="https://github.com/YinuoWang-CS/product-search-ranking"><b>product-search-ranking</b></a></td><td nowrap>Main quest</td><td><code>▓▓▓▓▓▓▓▓▓▓</code> CLEAR</td>
+<td>Search over 43K products: BM25 + vectors + LambdaMART + neural scores (nDCG@10 0.778 → 0.835), HNSW index written from scratch</td>
 </tr>
 <tr>
 <td>🧪 <a href="https://github.com/YinuoWang-CS/molecular-property-prediction"><b>molecular-property-prediction</b></a></td><td nowrap>Side quest</td><td><code>▓▓▓▓▓▓▓▓▓▓</code> CLEAR</td>
